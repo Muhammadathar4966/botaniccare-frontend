@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493673469413",
+    "project_id": "botaniccare-48496",
+    "storage_bucket": "botaniccare-48496.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493673469413:android:8652168f86c14e1339cb0c",
+        "android_client_info": {
+          "package_name": "com.botaniccare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANAWsoaGl2-qPsC4xrn3BrH_IbwEAOelg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
